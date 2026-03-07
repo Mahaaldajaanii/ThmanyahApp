@@ -1,0 +1,688 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C9237AC22F5865DD0004FF02 /* ThmanyahApp.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = C9237ABC2F5865DD0004FF02 /* ThmanyahApp.xcdatamodeld */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C9237A892F5864130004FF02 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C9237A6E2F5864100004FF02 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C9237A752F5864100004FF02;
+			remoteInfo = ThmanyahApp;
+		};
+		C9237A932F5864130004FF02 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C9237A6E2F5864100004FF02 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C9237A752F5864100004FF02;
+			remoteInfo = ThmanyahApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C9237A762F5864100004FF02 /* ThmanyahApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ThmanyahApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9237A882F5864130004FF02 /* ThmanyahAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ThmanyahAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9237A922F5864130004FF02 /* ThmanyahAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ThmanyahAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C9237ABB2F5865DD0004FF02 /* ThmanyahApp.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ThmanyahApp.xcdatamodel; sourceTree = "<group>"; };
+		C94529C52F58CA3B00F2AE90 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C9237AD52F5867620004FF02 /* Exceptions for "Resources" folder in "ThmanyahApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				"/Localized: Localizable/Localizable.strings",
+				Assets/Assets.xcassets,
+				"Fonts/IBMPlexSansArabic-Bold.otf",
+				"Fonts/IBMPlexSansArabic-ExtraLight.otf",
+				"Fonts/IBMPlexSansArabic-Light.otf",
+				"Fonts/IBMPlexSansArabic-Medium.otf",
+				"Fonts/IBMPlexSansArabic-Regular.otf",
+				"Fonts/IBMPlexSansArabic-SemiBold.otf",
+				"Fonts/IBMPlexSansArabic-Text.otf",
+				"Fonts/IBMPlexSansArabic-Thin.otf",
+				Fonts/license.txt,
+			);
+			target = C9237A752F5864100004FF02 /* ThmanyahApp */;
+		};
+		C9237AE32F5868F40004FF02 /* Exceptions for "Features" folder in "ThmanyahApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Home/Services/HomeService.swift,
+				Home/ViewModel/HomeViewModel.swift,
+				Home/Views/HomeHeaderView.swift,
+				Home/Views/HomeTab.swift,
+				Home/Views/HomeView.swift,
+				Home/Views/SectionView.swift,
+				Search/Services/SearchService.swift,
+				Search/ViewModel/SearchViewModel.swift,
+				Search/Views/Cell/SearchCell.swift,
+				Search/Views/Cell/SearchCell.xib,
+				Search/Views/SearchView.swift,
+				Search/Views/SearchViewController.swift,
+				Search/Views/SearchViewController.xib,
+			);
+			target = C9237A752F5864100004FF02 /* ThmanyahApp */;
+		};
+		C94529CF2F59300A00F2AE90 /* Exceptions for "App" folder in "ThmanyahApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				RootTabView.swift,
+				"ThmanyahAppApp .swift",
+			);
+			target = C9237A752F5864100004FF02 /* ThmanyahApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C9237A8B2F5864130004FF02 /* ThmanyahAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ThmanyahAppTests;
+			sourceTree = "<group>";
+		};
+		C9237AB02F5865C30004FF02 /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C94529CF2F59300A00F2AE90 /* Exceptions for "App" folder in "ThmanyahApp" target */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		C9237AB42F5865C30004FF02 /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		C9237AB52F5865C30004FF02 /* Features */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C9237AE32F5868F40004FF02 /* Exceptions for "Features" folder in "ThmanyahApp" target */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		C9237AD22F58671A0004FF02 /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C9237AD52F5867620004FF02 /* Exceptions for "Resources" folder in "ThmanyahApp" target */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C9237A732F5864100004FF02 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9237A852F5864130004FF02 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9237A8F2F5864130004FF02 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C9237A6D2F5864100004FF02 = {
+			isa = PBXGroup;
+			children = (
+				C9237AD12F5866FC0004FF02 /* ThmanyahApp */,
+				C9237ABC2F5865DD0004FF02 /* ThmanyahApp.xcdatamodeld */,
+				C9237A772F5864100004FF02 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C9237A772F5864100004FF02 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C9237A762F5864100004FF02 /* ThmanyahApp.app */,
+				C9237A882F5864130004FF02 /* ThmanyahAppTests.xctest */,
+				C9237A922F5864130004FF02 /* ThmanyahAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C9237AD12F5866FC0004FF02 /* ThmanyahApp */ = {
+			isa = PBXGroup;
+			children = (
+				C94529C52F58CA3B00F2AE90 /* Info.plist */,
+				C9237AD62F5867710004FF02 /* Tests */,
+				C9237AD22F58671A0004FF02 /* Resources */,
+				C9237AB02F5865C30004FF02 /* App */,
+				C9237AB42F5865C30004FF02 /* Core */,
+				C9237AB52F5865C30004FF02 /* Features */,
+			);
+			path = ThmanyahApp;
+			sourceTree = "<group>";
+		};
+		C9237AD62F5867710004FF02 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C9237A8B2F5864130004FF02 /* ThmanyahAppTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C9237A752F5864100004FF02 /* ThmanyahApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C9237A9C2F5864130004FF02 /* Build configuration list for PBXNativeTarget "ThmanyahApp" */;
+			buildPhases = (
+				C9237A722F5864100004FF02 /* Sources */,
+				C9237A732F5864100004FF02 /* Frameworks */,
+				C9237A742F5864100004FF02 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C9237AB42F5865C30004FF02 /* Core */,
+			);
+			name = ThmanyahApp;
+			packageProductDependencies = (
+			);
+			productName = ThmanyahApp;
+			productReference = C9237A762F5864100004FF02 /* ThmanyahApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C9237A872F5864130004FF02 /* ThmanyahAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C9237A9F2F5864130004FF02 /* Build configuration list for PBXNativeTarget "ThmanyahAppTests" */;
+			buildPhases = (
+				C9237A842F5864130004FF02 /* Sources */,
+				C9237A852F5864130004FF02 /* Frameworks */,
+				C9237A862F5864130004FF02 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C9237A8A2F5864130004FF02 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C9237A8B2F5864130004FF02 /* ThmanyahAppTests */,
+			);
+			name = ThmanyahAppTests;
+			packageProductDependencies = (
+			);
+			productName = ThmanyahAppTests;
+			productReference = C9237A882F5864130004FF02 /* ThmanyahAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C9237A912F5864130004FF02 /* ThmanyahAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C9237AA22F5864130004FF02 /* Build configuration list for PBXNativeTarget "ThmanyahAppUITests" */;
+			buildPhases = (
+				C9237A8E2F5864130004FF02 /* Sources */,
+				C9237A8F2F5864130004FF02 /* Frameworks */,
+				C9237A902F5864130004FF02 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C9237A942F5864130004FF02 /* PBXTargetDependency */,
+			);
+			name = ThmanyahAppUITests;
+			packageProductDependencies = (
+			);
+			productName = ThmanyahAppUITests;
+			productReference = C9237A922F5864130004FF02 /* ThmanyahAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C9237A6E2F5864100004FF02 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					C9237A752F5864100004FF02 = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					C9237A872F5864130004FF02 = {
+						CreatedOnToolsVersion = 26.2;
+						LastSwiftMigration = 2620;
+						TestTargetID = C9237A752F5864100004FF02;
+					};
+					C9237A912F5864130004FF02 = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = C9237A752F5864100004FF02;
+					};
+				};
+			};
+			buildConfigurationList = C9237A712F5864100004FF02 /* Build configuration list for PBXProject "ThmanyahApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ar,
+			);
+			mainGroup = C9237A6D2F5864100004FF02;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C9237A772F5864100004FF02 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C9237A752F5864100004FF02 /* ThmanyahApp */,
+				C9237A872F5864130004FF02 /* ThmanyahAppTests */,
+				C9237A912F5864130004FF02 /* ThmanyahAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C9237A742F5864100004FF02 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9237A862F5864130004FF02 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9237A902F5864130004FF02 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C9237A722F5864100004FF02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C9237AC22F5865DD0004FF02 /* ThmanyahApp.xcdatamodeld in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9237A842F5864130004FF02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C9237A8E2F5864130004FF02 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C9237A8A2F5864130004FF02 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C9237A752F5864100004FF02 /* ThmanyahApp */;
+			targetProxy = C9237A892F5864130004FF02 /* PBXContainerItemProxy */;
+		};
+		C9237A942F5864130004FF02 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C9237A752F5864100004FF02 /* ThmanyahApp */;
+			targetProxy = C9237A932F5864130004FF02 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C9237A9A2F5864130004FF02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C9237A9B2F5864130004FF02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C9237A9D2F5864130004FF02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ThmanyahApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Thamnyah.ThmanyahApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C9237A9E2F5864130004FF02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ThmanyahApp/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Thamnyah.ThmanyahApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C9237AA02F5864130004FF02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Thamnyah.ThmanyahAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ThmanyahApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ThmanyahApp";
+			};
+			name = Debug;
+		};
+		C9237AA12F5864130004FF02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Thamnyah.ThmanyahAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ThmanyahApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ThmanyahApp";
+			};
+			name = Release;
+		};
+		C9237AA32F5864130004FF02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Thamnyah.ThmanyahAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ThmanyahApp;
+			};
+			name = Debug;
+		};
+		C9237AA42F5864130004FF02 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Thamnyah.ThmanyahAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ThmanyahApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C9237A712F5864100004FF02 /* Build configuration list for PBXProject "ThmanyahApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9237A9A2F5864130004FF02 /* Debug */,
+				C9237A9B2F5864130004FF02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C9237A9C2F5864130004FF02 /* Build configuration list for PBXNativeTarget "ThmanyahApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9237A9D2F5864130004FF02 /* Debug */,
+				C9237A9E2F5864130004FF02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C9237A9F2F5864130004FF02 /* Build configuration list for PBXNativeTarget "ThmanyahAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9237AA02F5864130004FF02 /* Debug */,
+				C9237AA12F5864130004FF02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C9237AA22F5864130004FF02 /* Build configuration list for PBXNativeTarget "ThmanyahAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C9237AA32F5864130004FF02 /* Debug */,
+				C9237AA42F5864130004FF02 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		C9237ABC2F5865DD0004FF02 /* ThmanyahApp.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				C9237ABB2F5865DD0004FF02 /* ThmanyahApp.xcdatamodel */,
+			);
+			currentVersion = C9237ABB2F5865DD0004FF02 /* ThmanyahApp.xcdatamodel */;
+			path = ThmanyahApp.xcdatamodeld;
+			sourceTree = "<group>";
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = C9237A6E2F5864100004FF02 /* Project object */;
+}

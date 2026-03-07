@@ -1,0 +1,21 @@
+/*
+  Localizable.strings
+  ThmanyahApp
+
+  Created by Maha Aldajaani on 05/03/2026.
+  
+*/
+
+"home_tab_podcast" = "Podcasts";
+"home_tab_audio_articles" = "Audio Articles";
+"home_tab_books" = "Books";
+"home_tab_episodes" = "Episodes";
+"home_tab_for_you" = "For You";
+"home_greeting_evening" = "good evening";
+"home_greeting_name" = "Maha";
+"tab_home" = "Home";
+"tab_search" = "Search";
+"search_placeholder" = "Search for matches, shows, or movies";
+"language_change_title" = "Language Changed";
+"language_change_restart_message" = "The new language will be applied after reopening the app.";
+"ok" = "OK";

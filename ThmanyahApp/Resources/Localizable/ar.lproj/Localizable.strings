@@ -1,0 +1,21 @@
+/*
+  Localizable.strings
+  ThmanyahApp
+
+  Created by Maha Aldajaani on 05/03/2026.
+  
+*/
+
+"home_tab_podcast" = "البودكاست";
+"home_tab_audio_articles" = "المقالات الصوتية";
+"home_tab_books" = "الكتب";
+"home_tab_episodes" = "الحلقات";
+"home_tab_for_you" = "لك";
+"home_greeting_evening" = "مساء الخير";
+"home_greeting_name" = "مها";
+"tab_home" = "الرئيسية";
+"tab_search" = "بحث";
+"search_placeholder" = "ابحث عن المباريات أو البرامج أو الأفلام";
+"language_change_title" = "تم تغيير اللغة";
+"language_change_restart_message" = "سيتم تطبيق اللغة الجديدة بعد إعادة فتح التطبيق.";
+"ok" = "حسناً";
